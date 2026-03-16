@@ -1,0 +1,33 @@
+{
+  "version": "1.0.0",
+  "lastUpdated": "2026-03-16",
+  "lastUsed": "2026-03-16T00:00:00Z",
+  "mappings": [
+    {
+      "codePattern": "src/auth.ts",
+      "relatedDocs": [
+        "docs/api.md",
+        "README.md"
+      ],
+      "priority": "critical",
+      "analysisRules": {
+        "checkPublicAPI": true,
+        "checkExamples": true
+      },
+      "description": "認証モジュールの変更はAPIリファレンスとREADMEのサンプルコードに影響"
+    },
+    {
+      "codePattern": "src/**/*.ts",
+      "relatedDocs": [
+        "docs/api.md",
+        "README.md"
+      ],
+      "priority": "high",
+      "analysisRules": {
+        "checkPublicAPI": true,
+        "checkExamples": true
+      },
+      "description": "ソースコードの変更はAPIドキュメントとREADMEに影響する可能性がある"
+    }
+  ]
+}
